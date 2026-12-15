@@ -22,7 +22,8 @@ if __name__ == "__main__":
     log_data = [
         "User logged in",
         "User updated profile",
-        "Report exported"
+        "Report exported",
+        "Added succesfully"
     ]
 
     generate_log(log_data)
